@@ -95,7 +95,7 @@ export default function Hero() {
                     {/* Car Image (Top View) */}
                     <img
                         ref={carRef}
-                        src="https://raw.githubusercontent.com/paraschaturvedi/car-scroll-animation/main/McLaren%20720S%202022%20top%20view.png"
+                        src="/car.png"
                         alt="car"
                         className="car relative z-10 h-full w-auto object-contain"
                         style={{ left: 0 }}
